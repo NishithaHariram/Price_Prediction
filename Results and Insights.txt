@@ -1,0 +1,12 @@
+Summary:
+
+	The given project aims to predict the price of a car when the specifications are given.
+	Firstly, we represented the different types of graphs and charts to understand the data given to us.
+	Then we have used multiple models such as linear regression, ridge regression, Random Forest Regressor etc. We also used Randomized Search CV in order to get the most accurate model that gives the best metrics.
+	Finally, we stored them in a pickle file access later when ever required.
+
+
+Future Improvements:
+	Increase the data set size, to achieve a more accurate prediction, use more relevant data according to the age and location.
+	Removing the outliers such that the price predictions can be removed.
+	Can use a more advanced version of the models, and can the tune the parameters more for more accurate results.
